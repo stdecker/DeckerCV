@@ -171,7 +171,7 @@ Sampling Arterial Input Function (AIF) from Peripheral Arteries: Comparison of a
 
 ## Preprints & Under Review
 
-1. **Decker, ST**, Smith, ZT, Opurum, PC, Paula, VL, Sutart, D, Kurian, AS, Rout, S, Ramkumar, N, Funai, K (2026),\
+1. **Decker, ST**, Smith, ZT, Opurum, PC, Paula, VL, Stuart, D, Kurian, AS, Rout, S, Ramkumar, N, Funai, K (2026),\
 A High-fat, High-salt Diet Model of MDAKD Impairs Bioenergetic Efficiency for ATP Synthesis, *bioRxiv*, Under Review in *Function*
 
 1. **Decker, ST**, Opurum, PC, Choi, RH, Paula, V, Kurian, AS, Stuart, D, Sanchez, A, Al Rabadi, L, Ramkumar, N, Fisher-Wellman, KH, Funai, K (2025),\
