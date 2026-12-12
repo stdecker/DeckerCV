@@ -1,5 +1,5 @@
 ---
-title: "Stephen Decker's CV"
+title: "Stephen Decker's Resume"
 author: Stephen Decker
 date: "`r Sys.Date()`"
 output:
@@ -9,56 +9,16 @@ output:
     self_contained: true
 # uncomment this line to produce HTML and PDF in RStudio:
 #knit: pagedown::chrome_print
-editor_options: 
-  markdown: 
+editor_options:
+  markdown:
     wrap: 72
 ---
 
 ```{r, include=FALSE}
 knitr::opts_chunk$set(
-  results='asis', 
+  results='asis',
   echo = FALSE
 )
-library(tidyverse)
-library(glue)
-# ======================================================================
-# These variables determine how the the data is loaded and how the exports are
-# done.
-# Is data stored in google sheets? If no data will be gather from the csvs/
-# folder in project
-using_googlesheets <- TRUE
-# Just the copied URL from the sheet
-positions_sheet_loc <- "https://docs.google.com/spreadsheets/d/1MY5JRFv3pKLZCtqM3EmfsobBgSVt6v3PhFtv0U-JKQU/edit#gid=1730172225"
-# Is this sheet available for anyone to read? If you're using a private sheet
-# set this to false and go to gather_data.R and run the data loading manually
-# once to cache authentication
-sheet_is_publicly_readable <- TRUE
-# Is the goal of this knit to build a document that is exported to PDF? If so
-# set this to true to have links turned into footnotes at the end of the
-# document
-PDF_EXPORT <- FALSE
-# A global (gasp) variable that holds all the links that were inserted for
-# placement at the end
-links <- c()
-# ======================================================================
-# Now we source two external scripts. One contains functions for building the
-# text output and the other loads up our data from either googlesheets or csvs
-# Functions for building sections from CSV data
-source('parsing_functions.R') 
-# Load data for CV/Resume
-source('gather_data.R')
-# Now we just need to filter down the position data to include less verbose
-# categories and only the entries we have designated for the resume
-position_data <- position_data %>% 
-  filter(in_resume) %>% 
-  mutate(
-    # Build some custom sections by collapsing others
-    section = case_when(
-      section %in% c('research_positions', 'industry_positions') ~ 'positions', 
-      section %in% c('data_science_writings', 'by_me_press') ~ 'writings',
-      TRUE ~ section
-    )
-  ) 
 ```
 
 # Aside
@@ -67,32 +27,30 @@ position_data <- position_data %>%
 
 -   <i class="fa fa-envelope"></i>
     [decker.stephen.t\@gmail.com](mailto:decker.stephen.t@gmail.com){.email}
--   <i class="fa fa-phone"></i> (713) 452-9516
--   <i class="fa fa-twitter"></i>
-    \@[decker_st](https://twitter.com/decker_st)
-
-## Links & Resources {#about}
-
--   <i class="fa fa-file"></i>
-    [PubMed](https://pubmed.ncbi.nlm.nih.gov/?sort=date&term=Decker+ST&cauthor_id=30471329)
+-   <i class="fa fa-phone"></i> 713-452-9516
 -   <i class="fa fa-linkedin"></i>
-    [LinkedIn](https://www.linkedin.com/in/deckerst/)
--   <i class="fab fa-researchgate"></i>
-    [ResearchGate](https://www.researchgate.net/profile/Stephen-Decker-3)
--   <i class="fa fa-github"></i> [Github](https://github.com/stdecker)
--   <i class="fa fa-medium"></i> [Medium](https://medium.com/@decker_st)
+    [linkedin.com/in/deckerst](https://www.linkedin.com/in/deckerst/)
+-   <i class="fa fa-github"></i> [github.com/stdecker](https://github.com/stdecker)
+-   <i class="fa fa-file"></i>
+    [PubMed: Decker, Stephen Thomas](https://pubmed.ncbi.nlm.nih.gov/?sort=date&term=Decker+ST&cauthor_id=30471329)
 
-## Selected Skills {#skills}
+## Core Competencies {#skills}
 
-```{r}
-build_skill_bars(professional_skills)
-```
+**Clinical Development:** Late-Phase Trial Execution (Phase II-III),
+Protocol & IB Authoring, ICH-GCP Compliance, FDA/IRB Regulatory
+Submissions, CRF Design & Data Review, CRO Oversight, Observational &
+Interventional Studies.
 
-## Ongoing Projects {#ongoing}
+**Data Science & Analytics:** Python (Pandas, Scikit-learn), R
+(Tidyverse, lme4), Mixed-Effects Modeling, Reproducible Pipelines,
+Time-Series Analysis.
 
-*A Guide for the Analysis of High-Resolution Respirometry Data Using R*.
-**Version 2 Available on [GitHub](https://github.com/stdecker)**
+**Therapeutic Focus:** Obesity & GLP-1 Therapeutics, Cardiometabolic
+Disease, Metabolic Syndrome, Mitochondrial Physiology, Renal Physiology.
 
+**Data & Regulatory Operations:** Clinical Data Review & Cleaning,
+Python/R Analytics, Mixed-Effects Modeling, Biosensor Validation,
+Gold-Standard Comparison.
 
 ## Disclaimer {#disclaimer}
 
@@ -101,65 +59,205 @@ Last updated on `r Sys.Date()` using R version `r getRversion()` and
 
 # Main
 
-## Stephen Decker{#title}
+## Stephen Decker {#title}
 
-### PhD, ACSM-CEP 
+### PhD | Clinical & Translational Research Scientist | Clinical Data Scientist
 
+PhD-level clinical scientist with 6+ years leading end-to-end drug
+development across investigator-initiated and industry-partnered trials.
+Expert in late-phase protocol authoring, GCP-compliant data review, and
+cross-functional study execution in the obesity and cardiometabolic
+space, with direct GLP-1 program experience in collaboration with Novo
+Nordisk and Eli Lilly.
 
+## Professional Experience {data-icon="flask"}
 
-## Research Experience {data-icon="flask"}
+### Postdoctoral Research Scientist (Clinical & Preclinical)
 
-```{r}
-research %>% print_section('research_positions')
-```
+Molecular Medicine & Center for Metabolic Health, University of Utah
 
+Salt Lake City, UT
 
+Present - 2023
 
+-   **Protocol & Regulatory Document Authoring:** Authored clinical
+    study protocols, regulatory submission documents, and data
+    management frameworks across multi-site GLP-1 agonist and metabolic
+    disease trials, ensuring ICH-GCP compliance and alignment with FDA
+    requirements.
+-   **Grant Success:** Secured \$250K+ in funding by demonstrating
+    platform scalability and leading proposal development.
+-   **Cross-Functional Study Design & Translational Research:**
+    Coordinated across clinical, regulatory, and scientific teams to
+    translate therapeutic hypotheses into funded study designs;
+    developed preclinical models of metabolic kidney disease that
+    established a mechanistic rationale for clinical intervention
+    strategies.
+-   **GLP-1 Agonist Mechanistic Clinical Study (Novo Nordisk & Eli
+    Lilly):** Owned full lifecycle of a GCP-compliant mechanistic human
+    study examining GLP-1RA effects on metabolic efficiency,
+    contributing to Novo Nordisk and Eli Lilly's GLP-1 development
+    programs. Managed protocol authoring, IRB submissions, CRF
+    oversight, subject recruitment and screening, and adverse event
+    documentation.
+-   **Clinical Data Review & Decision Support:** Synthesized
+    multi-modal metabolic datasets into decision-ready summaries for
+    industry partners and internal leadership, directly informing
+    NDA-enabling discussions.
+-   **Advanced Statistical Modeling:** Developed mixed-effects models in
+    R to resolve nested biological variance and improve
+    interpretability across study endpoints.
+-   **Clinical Data Quality & Monitoring Automation:** Built and
+    validated an automated deep-learning platform for histological data
+    analysis, reducing manual review burden by 90%. Established
+    reproducible quality standards embedded in laboratory SOPs.
 
-## Education {data-icon="graduation-cap"}
+### Instructor of Human Physiology
 
-```{r}
-research %>% print_section('education')
-```
+Sandy Center, University of Utah
 
+Salt Lake City, UT
 
+Present - 2024
 
-## Selected Publications {data-icon="book-open"}
+-   **Course Design:** Developed and implemented a hybrid teaching model
+    combining asynchronous, recorded lectures with active in-person and
+    online discussion forums to enhance student flexibility and
+    engagement.
+-   **Strategic Outcome Assessment:** Designed real-world case-based
+    discussion prompts on topics such as pharmacological mechanisms of
+    action, comparative physiology, and systems-level problem-solving to
+    promote critical thinking and knowledge application.
+-   **Course Innovation:** Integrated omics datasets, in vitro
+    diagnostic data, and bioassay outputs into lecture content to expose
+    students to current research and translational tools.
 
+### Research Physiologist & Coordinator
 
+Center for Health and Human Performance, University of Massachusetts
+Amherst
 
-### Effects of Cigarette Smoke on *In Situ* Mitochondrial Substrate Oxidation of Slow- and Fast-Twitch Skeletal Muscles
+Amherst, MA
 
-**Decker, ST**, Matias, AA, Bannon, ST, Madden, JP, Alexandrou-Majaj, N, Layec, G
+2023 - 2017
+
+-   **Industry-Sponsored Biosensor Validation (Epicore Biosystems;
+    Novartis):** Led Phase I/II validation of a sweat-based hydration
+    biosensor and assisted Novartis Phase I validation of a wall-mounted
+    global health monitor, applying equivalence testing against
+    gold-standard biomarkers for pre-IDE submissions.
+-   **Regulatory & Process Improvement:** Managed cross-functional human
+    studies; reduced IRB review cycle time by 30% through implementation
+    of standardized protocol templates.
+-   **Complex Data Integration:** Applied ^1^H- and ^31^P-MRS imaging to
+    evaluate in vivo mitochondrial function, integrating imaging and
+    metabolic biomarker data to enhance diagnostic resolution.
+-   **Recruitment Strategy:** Boosted enrollment rates by 40% using
+    targeted digital outreach and pre-screening tools.
+
+### Clinical Exercise Physiologist & Clinical Research Coordinator
+
+Baylor College of Medicine & Michael E. Debakey VA Hospital
+
+Houston, TX
+
+2017 - 2016
+
+-   **Cardiometabolic Research:** Conducted clinical trials on diet,
+    exercise, and hormonal interventions in elderly populations,
+    collecting and analyzing physiological data (DEXA, blood panels, VO2
+    max) to monitor intervention impact.
+-   **Study Compliance:** Achieved 90% subject compliance across
+    multiple intervention arms through feedback-driven performance
+    metrics and behavioral coaching.
+
+## Education {data-icon="graduation-cap" data-concise="true"}
+
+### PhD, Human Physiology
+
+University of Massachusetts Amherst
 
 N/A
 
 2023
 
-*Life Sciences*
+### MS, Kinesiology
 
-### The Receptor for Advanced Glycation End Products (RAGE) is involved in Mitochondrial Function and Cigarette Smoke-Induced Oxidative Stress [PubMed](https://pubmed.ncbi.nlm.nih.gov/36586455/)
-
-Kwon, OS, **Decker, ST**,  Zhao, J, Hoidal, JR, Hueckstadt, T, Sanders,
-KA, Richardson, RS, Layec, G
+Stephen F. Austin State University
 
 N/A
 
-2022
+2016
 
-*Free Radical Biology & Medicine*
+### BS, Kinesiology
 
-
-### Skeletal muscle Mitochondrial Adaptations Induced by Long-term Cigarette Smoke Exposure [PubMed](https://www.ncbi.nlm.nih.gov/labs/pmc/articles/PMC8321829/)
-
-**Decker, ST**, Kwon, OS, Zhao, J, Hoidal, JR, Hueckstadt, T, Sanders,
-KA, Richardson, RS, Layec, G
+Stephen F. Austin State University
 
 N/A
 
-2021
+2014
 
-*American Journal of Physiology - Endocrinology & Metabolism*
+## Certifications & Skills {data-icon="certificate"}
 
 
 
+**Certifications:** Clinical Exercise Physiologist (ACSM), Office of
+Regulatory Affairs & Quality (Duke University), Six Sigma White Belt.
+
+**Technical Stack:** R, Python, SQL concepts, Git/GitHub, GraphPad
+Prism.
+
+**Laboratory & Clinical:** High-Resolution Respirometry, qPCR, ELISA,
+Phlebotomy, EKG, VO2 Max Testing.
+
+## Selected Publications {data-icon="book-open"}
+
+### Mitochondrial Lipids in the Regulation of Energy Flux through OXPHOS
+
+**Decker ST**, Funai K
+
+N/A
+
+2024
+
+*Cell Metabolism*
+
+### A Platform for Mitochondrial Profiling in Enriched Kidney Segments Under Thermodynamic Control
+
+**Decker ST** et al.
+
+N/A
+
+N/A
+
+Under Review, *Kidney International*
+
+### High-Fat, High-Salt Feeding Uncovers Strain-Dependent Renal Adaptations and Mitochondrial Dysfunction
+
+**Decker ST** et al.
+
+N/A
+
+N/A
+
+Under Review, *JASN*
+
+### Humanized Col4a5 Missense Knock-In Mice as a Translational Model of X-Linked Alport Syndrome
+
+**Decker ST** et al.
+
+N/A
+
+N/A
+
+In Preparation, *Kidney International*
+
+### Combined Sedentarism and High-Fat Diet Induce Early Signs of Kidney Injury
+
+Opurum PC, **Decker ST** et al.
+
+N/A
+
+2025
+
+*AJP-Renal Physiology*

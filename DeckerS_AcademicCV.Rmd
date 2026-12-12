@@ -1,10 +1,10 @@
 ---
 name: Stephen
 surname: Decker
-position: "Ph.D., ACSM-CEP, -EP, -EIM"
-address: "Amherst, Massachusetts"
+position: "Ph.D., ACSM-CEP"
+address: "Salt Lake City, Utah"
 phone: "(713) 452-9516"
-email: "stdecker@umass.edu"
+email: "decker.stephen.t@gmail.com"
 twitter: "decker_st"
 github: "stdecker"
 date: "Updated `r format(Sys.time(), '%B %Y')` using R version `r getRversion()`"
@@ -17,205 +17,296 @@ output: vitae::hyndman
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE)
 library(vitae)
+library(tibble)
 ```
 
-# Academic & Research Training
+# Education
 
 ```{r}
-library(tibble)
 tribble(
   ~ Degree, ~ Year, ~ Institution, ~ Where, ~ Details,
-  "Postoctoral Scholar", "Starting March 2023", "University of Utah", "Salt Lake City, Utah", "Primary Mentor: Katsu Funai, Ph.D. \\href{https://pubmed.ncbi.nlm.nih.gov/?term=Funai+K&cauthor_id=24009397}{[PubMed]}",
-  "Research Project Manager", "Nov 2022-March 2023", "Institute for Applied Life Sciences - University of Massachusetts Amherst", "Amherst, Massachusetts", "Primary Supervisor: Mike Busa, Ph.D.",
-  "Research Project Manager", "Nov 2022-March 2023", "Institute for Applied Life Sciences - University of Massachusetts Amherst", "Amherst, Massachusetts", "Oversaw insdustry-funded projects involving wearable biosensors",
-  "Research Project Manager", "Nov 2022-March 2023", "Institute for Applied Life Sciences - University of Massachusetts Amherst", "Amherst, Massachusetts", "Assisted in other collaborative projects for the Center for Human Health and Performance",
-  "Doctor of Philosophy,  Kinesiology (Physiology)", "Aug 2018-Nov 2022","University of Massachusetts Amherst",  "Amherst, Massachusetts", "Primary Mentor: Gwenael Layec, Ph.D. \\href{https://pubmed.ncbi.nlm.nih.gov/?term=Layec+G}{[PubMed]}",
-  "Doctor of Philosophy,  Kinesiology (Physiology)", "Aug 2018-Nov 2022","University of Massachusetts Amherst",  "Amherst, Massachusetts", 'Dissertation Project: Mechanisms of Cigarette Smoke-Induced Mitochondrial Dysfunction in Striated Muscle and Aorta', 
-  "Doctor of Philosophy, Nutrition and Integrative Physiology", "Jul 2017-Aug 2018", "University of Utah", "Salt Lake City, Utah", "Primary Mentor: Gwenael Layec, Ph.D.", 
-  "Doctor of Philosophy, Nutrition and Integrative Physiology", "Jul 2017-Aug 2018", "University of Utah", "Salt Lake City, Utah", "Transferred to University of Massachusetts Amherst",
-  "Research Clinical Exercise Physiologist", "May 2016-Jul 2017", "Baylor College of Medicine", "Houston, Texas", "Primary Supervisor: Dennis T Villareal, MD \\href{https://pubmed.ncbi.nlm.nih.gov/?term=Villareal+DT&cauthor_id=26892583}{[PubMed]}",
-  "Research Clinical Exercise Physiologist", "May 2016-Jul 2017", "Baylor College of Medicine", "Houston, Texas", "Prepared and administered exercise testing and prescription for high-risk older adults involved in various clinical research trials",
-  "Master of Science, Kinesiology", "Aug 2016", "Stephen F. Austin State University", "Nacogdoches, Texas", "Primary Mentor: James Rowe, Ph.D.",
-  "Master of Science, Kinesiology", "Aug 2016", "Stephen F. Austin State University", "Nacogdoches, Texas", "Thesis Project: Effects of High-Intensity Interval Training on Postprandial Lipemia and Glycemia",
-  "Bachelor of Science, Kinesiology", "May 2014", "Stephen F. Austin State University", "Nacogdoches, Texas", "Graduated with Honors, Cum Laude", 
-) %>% 
+  "Postdoctoral Fellow", "03/2023 - 06/2026", "University of Utah", "Salt Lake City, Utah", "Mitochondrial Bioenergetics, Renal Pathology",
+  "Postdoctoral Fellow", "03/2023 - 06/2026", "University of Utah", "Salt Lake City, Utah", "Primary Mentor: Katsu Funai, Ph.D. \\href{https://pubmed.ncbi.nlm.nih.gov/?term=Funai+K&cauthor_id=24009397}{[PubMed]}",
+  "Doctor of Philosophy, Kinesiology", "07/2017 - 02/2023", "University of Massachusetts Amherst", "Amherst, Massachusetts", "Kinesiology, Physiology, Mitochondrial Bioenergetics",
+  "Doctor of Philosophy, Kinesiology", "07/2017 - 02/2023", "University of Massachusetts Amherst", "Amherst, Massachusetts", "Primary Mentor: Gwenael Layec, Ph.D. \\href{https://pubmed.ncbi.nlm.nih.gov/?term=Layec+G}{[PubMed]}",
+  "Doctor of Philosophy, Kinesiology", "07/2017 - 02/2023", "University of Massachusetts Amherst", "Amherst, Massachusetts", "Dissertation Project: Mechanisms of Cigarette Smoke-Induced Mitochondrial Dysfunction in Striated Muscle and Aorta",
+  "Master of Science, Kinesiology", "08/2014 - 08/2016", "Stephen F. Austin State University", "Nacogdoches, Texas", "Kinesiology, Human Performance",
+  "Master of Science, Kinesiology", "08/2014 - 08/2016", "Stephen F. Austin State University", "Nacogdoches, Texas", "Thesis Project: Effects of High-Intensity Interval Training on Postprandial Lipemia and Glycemia",
+  "Bachelor of Science, Kinesiology", "08/2010 - 05/2014", "Stephen F. Austin State University", "Nacogdoches, Texas", "Graduated with Honors, Cum Laude"
+) %>%
   detailed_entries(Degree, Year, Where, Institution, Details, .protect = FALSE)
+```
+
+# University of Utah Academic History
+
+```{r}
+tribble(
+  ~ Year, ~ Position, ~ Unit,
+  "2025 - Present", "Instructor (Human Physiology)", "Department of Biology",
+  "2023 - 2026", "Postdoctoral Fellow", "Molecular Medicine"
+) %>%
+  detailed_entries(Position, Year, Unit)
+```
+
+# Professional Experience
+
+```{r}
+tribble(
+  ~ Year, ~ Position, ~ Institution,
+  "2026 - Present", "Director, Clinical Development", "Octavian Solutions",
+  "2025 - Present", "Instructor (Human Physiology)", "University of Utah Department of Biology",
+  "2026", "Clinical Research Scientist", "Octavian Solutions",
+  "2023 - 2026", "Postdoctoral Research Associate", "Molecular Medicine Program, University of Utah Diabetes & Metabolism Research Center",
+  "2022 - 2023", "Clinical Research Manager", "University of Massachusetts Amherst Institute for Applied Life Science",
+  "2018 - 2022", "Graduate Research Assistant", "University of Massachusetts Amherst Department of Kinesiology",
+  "2016 - 2017", "Research Clinical Exercise Physiologist", "Baylor College of Medicine, Internal Medicine, Section of Endocrinology, Diabetes, and Metabolism",
+  "2014 - 2016", "Graduate Teaching Assistant", "Stephen F. Austin State University Department of Kinesiology"
+) %>%
+  detailed_entries(Position, Year, Institution)
+```
+
+# Reviewer Experience
+
+- American Journal of Hypertension
+- American Journal of Physiology-Cell Physiology
+- American Journal of Physiology-Endocrinology & Metabolism
+- American Journal of Physiology-Heart and Circulatory Physiology
+- American Journal of Physiology-Renal Physiology
+- American Journal of Physiology-Journal of Applied Physiology
+- Cell Biochemistry and Function
+- International Immunopharmacology
+- Journal of Physiology
+- Nature Cell Biology
+- Reviews in Endocrine and Metabolic Disorders
+
+# Training
+
+```{r}
+tribble(
+  ~ Year, ~ Title, ~ Institution,
+  "2026", "Spatial Transcriptomics Workshop", "WashU Pediatric Centers for Excellence in Nephrology",
+  "2026", "AI in Protein Structure, Function, and Discovery", "University of Utah",
+  "2026", "Spatial Protein Imaging Workshop", "O'Brien Center, Indiana University",
+  "2026", "Grant Funding Workshop", "Office of Corporate and Foundation Relations, University of Utah",
+  "2026", "Teaching Institute Workshop", "Center for Teaching Excellence, University of Utah",
+  "2025", "Proteomics Methods and Analysis Workshop", "University of Utah",
+  "2025", "Mental Health for Higher Ed and Healthcare (CITI)", "University of Utah",
+  "2025", "Good Clinical Practice Course (CITI)", "University of Utah",
+  "2025", "Biomedical Research Investigators and Key Personnel (CITI)", "University of Utah",
+  "2024", "Office of Regulatory Affairs & Quality Training Program", "Duke University",
+  "2023", "Responsible Conduct in Research", "University of Utah",
+  "2023", "Research Animal Training", "University of Utah",
+  "2023", "Biosafety Level 2 Training", "University of Utah",
+  "2022", "Peer Reviewer Training Program", "American Physiological Society",
+  "2020", "Research Animal Training", "University of Massachusetts Amherst",
+  "2018", "MRI Safety Training", "University of Utah",
+  "2018", "Oroboros O2K Training Workshop", "Schröcken, Austria"
+) %>%
+  detailed_entries(Title, Year, Institution)
+```
+
+# Research Funding
+
+```{r}
+tribble(
+  ~ Date, ~ Award, ~ Institution, ~ Outcome,
+  "06/2026", "Pilot & Feasibility Grant", "Nutrition & Obesity Research Centers", "Funded",
+  "06/2026", "Pilot & Feasibility Grant", "Pediatric Centers for Excellence in Nephrology (NIH)", "Not Funded (Scores: 2, 4)",
+  "06/2026", "K01 Research Scientist Development Award", "NIH", "Under Review",
+  "04/2026", "Postdoctoral Fellowship", "American Diabetes Association", "Under Review",
+  "11/2025", "Transition to Independence Award", "American Society of Nephrology", "Discussed - Not Funded",
+  "06/2025", "K99/R00 Career Transition Award", "NIDDK", "Competitive - Not Discussed",
+  "05/2025", "Pilot & Feasibility Grant", "Pediatric Centers for Excellence in Nephrology (NIH)", "Not Funded (Scores: 3, 4)",
+  "04/2025", "F32 NRSA Postdoctoral Fellowship", "National Institutes of Health National Institutes of Diabetes and Digestive and Kidney Diseases", "Not Discussed",
+  "11/2024", "Pilot & Feasibility Grant", "Pediatric Centers for Excellence in Nephrology (NIH)", "Not Funded (Scores: 3, 5)",
+  "07/2023", "Research Grant", "National Kidney Foundation of Utah & Idaho", "Funded - $15,000",
+  "09/2023", "T32 Metabolism Postdoctoral Fellowship", "University of Utah", "Funded",
+  "10/2019", "Predoctoral Fellowship", "American Heart Association", "Not Funded"
+) %>%
+  detailed_entries(Award, Date, Outcome, Institution)
 ```
 
 # Publications
 
-## In Press
+## Published
 
-### As First Author
+1. Erol, ME, Matias, AA, Serviente, CF, **Decker, ST**, Nagarajan, R, Ramadan, S, Fur, YL, Park, S-Y, Layec, G (2026),\
+In vivo quantification of mitochondrial O~2~ affinity in human skeletal muscle using ^1^H-magnetic resonance spectroscopy of deoxy-myoglobin, *Journal of Physiology* [[DOI](https://doi.org/10.1113/JP290548)]
+
+1. Brothwell, MJ, Maschek, AJ, Cao, G, Poss, AM, Peterlin, AD, Wang, L, Shashout, JL, Siripoksup, P, Johnson, JM, Prola, A, Tippetts, TS, Nikolova, LS, Choi, RH, **Decker, ST**, Patil, MH, Holland, WL, Nowinski, SM, Lark, DS, Ho, L, Hale, G, Fisher-Wellman, KH, Mimche, PN, Evanson, KJ, Cox, JE, Summers, SA, Gerhart-Hines, Z, Funai, K (2025),\
+Low Hepatic Cardiolipin Levels Promote Electron Leak to Steatohepatitis, *eLife*
+
+1. Opurum, PC, **Decker, ST**, Stuart, D, Peterlin, AD, Paula, VL, Siripoksup, P, Drummond, MJ, Sanchez, A, Ramkumar, N, Funai, K (2025),\
+Combined sedentarism and high-fat diet induce early signs of kidney injury in C57BL/6J mice, *American Journal of Physiology-Renal Physiology*
+
+1. **Decker, ST**, Funai, K (2024),\
+Mitochondrial Lipids in the Regulation of Energy Flux through OXPHOS, *Cell Metabolism*
+
+1. Bannon, ST, **Decker, ST**, Erol, ME, Fan, R, Huang, T, Chung, S, Layec, G (2024),\
+Mitochondrial Free Radicals Contribute to Cigarette Smoke-Induced Impairment of Oxidative Phosphorylation in Skeletal Muscle, *Free Radical Biology & Medicine*
+
+1. Matias, AA, Serviente, C, **Decker, ST**, Erol, ME, Giuriato, G, Nagarajan, R, Le Fur, Y, Layec, G (2024),\
+Repeatability of Alkaline Inorganic Phosphate Quantification in Skeletal Muscle Using ^31^P-Magnetic Resonance Spectroscopy at 3T, *NMR in Biomedicine*
+
+1. **Decker, ST**, Matias, AA, Cuadra, AE, Erol, ME, Serviente, C, Fenelon, K, Layec, G (2023),\
+Tissue-Specific Mitochondrial Toxicity of Cigarette Smoke Concentrate: Consequence to Oxidative Phosphorylation, *American Journal of Physiology-Heart and Circulatory Physiology*
+
+1. **Decker, ST**, Alexandrou-Majaj, N, Layec, G (2023),\
+Effects of Acute Cigarette Smoke Exposure on Mitochondrial Energy Transfer in Fast and Slow Twitch Skeletal Muscle, *Biochimica et Biophysica Acta - Bioenergetics*
 
 1. **Decker, ST**, Matias, AA, Bannon, ST, Madden, JP, Alexandrou-Majaj, N, Layec, G (2023),\
-Effects of Cigarette Smoke on *In Situ* Mitochondrial Substrate Oxidation of Slow- and Fast-Twitch Skeletal Muscles, *Life Sciences* 
+Effects of Cigarette Smoke on *In Situ* Mitochondrial Substrate Oxidation of Slow- and Fast-Twitch Skeletal Muscles, *Life Sciences*
 
-1. Kwon, OS, **Decker, ST**,  Zhao, J, Hoidal, JR, Hueckstadt, T, Sanders KA, Richardson, RS, Layec, G (2022),\
-The Receptor for Advanced Glycation End Products (RAGE) is involved in Mitochondrial Function and Cigarette Smoke-Induced Oxidative Stress, *Free Radical Biology & Medicine* [[PubMed](https://pubmed.ncbi.nlm.nih.gov/36586455/)]
+1. Serviente, C, **Decker, ST**, Layec, G (2022),\
+From Heart to Muscle: Pathophysiological Mechanisms Underlying Long-Term Physical Sequelae from SARS-CoV-2 Infection, *Journal of Applied Physiology* [[PubMed](https://pubmed.ncbi.nlm.nih.gov/35019775/)]
+
+1. Kwon, OS, **Decker, ST**, Zhao, J, Hoidal, JR, Hueckstadt, T, Sanders, KA, Richardson, RS, Layec, G (2022),\
+The Receptor for Advanced Glycation End Products (RAGE) Is Involved in Mitochondrial Function and Cigarette Smoke-Induced Oxidative Stress, *Free Radical Biology & Medicine* [[PubMed](https://pubmed.ncbi.nlm.nih.gov/36586455/)]
 
 1. **Decker, ST**, Kwon, OS, Zhao, J, Hoidal, JR, Hueckstadt, T, Sanders, KA, Richardson, RS, Layec, G (2021),\
-  Skeletal muscle Mitochondrial Adaptations Induced by Long-term Cigarette Smoke Exposure, *American Journal of Physiology Endocrinology & Metabolism* [[PubMed](https://www.ncbi.nlm.nih.gov/labs/pmc/articles/PMC8321829/)]
+Skeletal Muscle Mitochondrial Adaptations Induced by Long-Term Cigarette Smoke Exposure, *American Journal of Physiology - Endocrinology & Metabolism* [[PubMed](https://www.ncbi.nlm.nih.gov/labs/pmc/articles/PMC8321829/)]
 
-### As Co-author
+1. Li, X, Conlin, CC, **Decker, ST**, Hu, N, Mueller, M, Khor, L, Hanrahan, C, Layec, G, Lee, VS, Zhang, JL (2019),\
+Sampling Arterial Input Function (AIF) from Peripheral Arteries: Comparison of a Temporospatial-Feature Based Method Against Conventional Manual Method, *Magnetic Resonance Imaging* [[PubMed](https://pubmed.ncbi.nlm.nih.gov/30471329/)]
 
-4. Serviente, C, **Decker, ST**, Layec, G (2022), From heart to muscle: pathophysiological mechanisms underlying long-term physical sequelae from SARS-CoV-2 infection,
-  *Journal of Applied Physiology*, [[PubMed](https://pubmed.ncbi.nlm.nih.gov/35019775/)]
-  
-4. Li, X, Conlin, CC, **Decker, ST**, Hu, N, Mueller, M, Khor, L, Hanrahan, C, Layec, G, Lee, VS, Zhang, JL (2019),\
-    Sampling Arterial Input Function (AIF) from Peripheral Arteries: Comparison of a Temporospatial-feature Based Method Against Conventional Manual Method, *Magnetic Resonance Imaging* [[PubMed](https://pubmed.ncbi.nlm.nih.gov/30471329/)]\
+## Preprints & Under Review
 
+1. **Decker, ST**, Smith, ZT, Opurum, PC, Paula, VL, Sutart, D, Kurian, AS, Rout, S, Ramkumar, N, Funai, K (2026),\
+A High-fat, High-salt Diet Model of MDAKD Impairs Bioenergetic Efficiency for ATP Synthesis, *bioRxiv*, Under Review in *Function*
 
-## Under Review
+1. **Decker, ST**, Opurum, PC, Choi, RH, Paula, V, Kurian, AS, Stuart, D, Sanchez, A, Al Rabadi, L, Ramkumar, N, Fisher-Wellman, KH, Funai, K (2025),\
+A Platform for Mitochondrial Profiling in Enriched Kidney Segments Under Thermodynamic Control, *bioRxiv*, Under Review in *Kidney International*
 
-1. **Decker, ST**, Alexandrou-Majaj, N, Layec, G, Effects of Acute Cigarette Smoke Exposure on Mitochondrial Energy Transfer in Fast and Slow Twitch Skeletal Muscle, Under Review in *Biochimica et Biophysica Acta - Bioenergetics* since Dec. 2022
+1. Nagarajan, R, Ramadan, S, Matias, AM, Serviente, CF, **Decker, ST**, Erol, ME, Le Fur, Y, Layec, G (2025),\
+Enhanced detection of deoxy-myoglobin in the skeletal muscle using ^1^H magnetic resonance spectroscopy at 3T, *SSRN* [[DOI](http://dx.doi.org/10.2139/ssrn.5692170)]
 
+1. Nagarajan, R, Ramadan, S, Matias, AM, Serviente, CF, **Decker, ST**, Erol, ME, Le Fur, Y, Layec, G (2025),\
+Quantification of Skeletal Muscle Intracellular O~2~ Availability in Vivo by ^1^H Magnetic Resonance Spectroscopy of Deoxymyoglobin at 3T, *SSRN* [[DOI](http://dx.doi.org/10.2139/ssrn.5376211)]
 
-## In Preparation
+1. **Decker, ST** (2025),\
+Ontoenergetics: A Thermodynamic Theory of Life, Aging, and Death, *OSF Preprints*
 
-1. **Decker, ST**, Matias, AA, Cuadra, AE, Erol, ME, Serviente, C, Fenelon, K, Layec, G\
-Tissue Specificity of Mitochondrial Toxicity Induced by Cigarette Smoke in Striated Muscles and Aorta
+# Major Projects
 
-1. **Decker, ST**, Bannon, ST, Huang, T, Erol, ME, Layec, G\
-Effects of Acute Cigarette Smoke Exposure on Simultaneous Measurements of Mitochondrial Oxygen Consumption and ROS Production *In Situ*
+```{r}
+tribble(
+  ~ Title, ~ Institution, ~ Status,
+  "Developing a Novel Mouse Model of X-Linked Alport Syndrome (XLAS)", "University of Utah", "Ongoing",
+  "Effects of GLP-1 Receptor Agonist Treatment on Skeletal Muscle Mitochondrial Bioenergetic Efficiency in Humans", "University of Utah", "Ongoing",
+  "Effects of Semaglutide Treatment on Kidney Mitochondrial Bioenergetics", "University of Utah", "Completed",
+  "A Platform for Mitochondrial Profiling in Enriched Kidney Segments Under Thermodynamic Control", "University of Utah", "Completed",
+  "Assessment of Mitochondrial Function in a Mouse Model of Mild Chronic Kidney Disease Induced by High-Fat and High-Salt (HF/HS) Diet", "University of Utah", "Completed",
+  "Mechanisms of Cigarette Smoke-Induced Mitochondrial Dysfunction in Striated Muscle and Aorta", "University of Massachusetts Amherst", "Completed",
+  "Development of a Method to Quantify Mitochondrial Content Using the Alkaline Pi Peak via 31P Magnetic Resonance Spectroscopy", "University of Massachusetts Amherst", "Completed",
+  "Effects of Tetrahydrobiopterin (BH4) Supplementation on Vascular and Mitochondrial Functions in Patients with COPD", "University of Utah", "Completed",
+  "Lifestyle Intervention in Older Men With Obesity and Hypogonadism", "Baylor College of Medicine", "Completed",
+  "Lifestyle Intervention Strategy to Treat Diabetes in Older Adults", "Baylor College of Medicine", "Completed"
+) %>%
+  detailed_entries(Title, Status, Institution)
+```
 
-1. **Decker, ST**, Matias, AA, Bannon, ST, Madden, JP, Erol, ME, Chipkin, S, Kent, JA, Miller, M, Layec, G\
-Effects of Sedentary Time on *In Situ* Mitochondrial Substrate Oxidation Across the Human Lifespan
+# Selected Poster Presentations
 
-1. Matias, AA, Serviente, C, **Decker, ST**, Erol, ME, Giuriato, G, Nagarajan, R, Le Fur, Y, Layec, G,\
-^31^P-MRS of Alkaline Inorganic Phosphate in Young, Sedentary Adults: A Reproducibility Study
+1. **Decker, ST**, et al. (2025), Novel Humanized X-Linked Alport Syndrome Missense Variants Induce ER Stress and Early Glomerular Dysfunction, *American Society of Nephrology (Houston, TX)*; *American Society of Matrix Biology (Baltimore, MD)*
 
-1. Matias, AA, Thurston, T, **Decker, ST**, Hart, CH, Zhao, J, Le Fur, Y, Jeong, EK, Trinity, JD, Kwon, OS, Layec, G,\
-Central and Peripheral Cardiovascular Responses to Submaximal Plantar Flexion Exercise in Patients with COPD
+1. **Decker, ST**, et al. (2025), Comprehensive Profiling of In Situ Mitochondrial Bioenergetics in Enriched Murine and Human Permeabilized Nephron Segments, *American Society of Nephrology (Houston, TX)*
 
+1. **Decker, ST**, et al. (2025), Development of an Automated Image Analysis Pipeline for Segmenting and Quantifying Renal Histopathology, *Center for Metabolic Health Retreat (Salt Lake City, UT)*
 
+1. Smith, ZT, **Decker, ST** (2025), Investigating Strain-Dependent Mechanisms of Renal Injury Driven by a High-Fat, High-Sodium Diet, *Center for Metabolic Health Retreat (Salt Lake City, UT)*
 
-## Selected Posters & Abstracts
+1. Moses, K, **Decker, ST**, et al. (2024), Effects of 1- and 3-Weeks of Semaglutide on Mouse Kidney Mitochondrial Bioenergetics, *BRIDGE UP HBCU Poster Session (Salt Lake City, UT)*
 
-1.   **Decker, ST**, et al. (2022), Effects of Cigarette Smoke on *In Situ* Mitochondrial Substrate Oxidation on Slow- and Fast-Twitch Skeletal Muscles, *Institute of Applied Life Sciences Core Showcase (Amherst, MA)*\
+1. **Decker, ST**, et al. (2024), Development of CRISPR/Cas9-Based Mouse Models for X-linked Alport Syndrome, *American Physiological Society Physiology Summit (Long Beach, CA)*
 
-1.   **Decker, ST**, et al. (2020), Oxidative Stress Induced By Long-Term Cigarette Smoke Exposure Does Not Alter\
-    Mitochondrial Respiration in Skeletal Muscle of C57BL6 Mice, *Keystone Symposium: New Insights into the*\
-    *Biology of Exercise (Keystone, CO)*\
+1. **Decker, ST**, et al. (2024), A Novel Approach for Assessing Mitochondrial Respiration in Freshly Isolated Glomerular and Tubular Fractions from Whole Mouse Kidney, *American Physiological Society Physiology Summit (Long Beach, CA)*
 
-1.   **Decker, ST**, et al. (2019), Knockout of the Receptor for Advanced Glycation End Products (RAGE) Increases Skeletal Muscle Mitochondria Content and Alters Mitochondrial Function, *Muscle Biology Conference (Gainesville, FL)*\
+1. Paula, V, **Decker, ST**, et al. (2024), Assessment of Mitochondrial Function in a Mouse Model of Mild Chronic Kidney Disease Induced by High-Fat and High-Salt Diet, *American Physiological Society Physiology Summit (Long Beach, CA)*
 
-1.   Layec, G, Conlin, C, Dong, J, **Decker, ST**, et al. (2018), Assessment of Perfusion-metabolism matching in\
-    exercising muscle from dynamic contrast-enhanced MRI and T2 mapping, *International Society for Magnetic*\
-    *Resonance in Medicine (Paris, FR)*\
+1. **Decker, ST**, et al. (2022), Effects of Cigarette Smoke on *In Situ* Mitochondrial Substrate Oxidation on Slow- and Fast-Twitch Skeletal Muscles, *Institute of Applied Life Sciences Core Showcase (Amherst, MA)*
 
-1.   Conlin, C, Dong, J, **Decker ST**, et al, 2018, Reproducibility of calf-muscle perfusion measurements from dynamic contrast-enhanced MRI, *International Society for Magnetic Resonance in Medicine (Paris, FR)*\
+1. **Decker, ST**, et al. (2020), Oxidative Stress Induced by Long-Term Cigarette Smoke Exposure Does Not Alter Mitochondrial Respiration in Skeletal Muscle of C57BL6 Mice, *Keystone Symposium: New Insights into the Biology of Exercise (Keystone, CO)*
 
-1.   **Decker, ST**, et al. 2018, Effects of Tetrahydrobiopterin on Limb Blood Flow and Muscle Metabolism in Patients with COPD, *American College of Sports Medicine Annual Meeting (Minneapolis, MN)*\
+1. **Decker, ST**, et al. (2019), Knockout of the Receptor for Advanced Glycation End Products (RAGE) Increases Skeletal Muscle Mitochondria Content and Alters Mitochondrial Function, *Muscle Biology Conference (Gainesville, FL)*
 
-1.   **Decker, ST**, Rowe, J, 2017 Effects of Acute Exercise on Postprandial Lipemia and Postprandial Glycemia, *Texas*\
-    *American College of Sports Medicine Regional Conference (Waco, TX)*\
+1. Layec, G, Conlin, C, Dong, J, **Decker, ST**, et al. (2018), Assessment of Perfusion-Metabolism Matching in Exercising Muscle Using Dynamic Contrast-Enhanced MRI and T2 Mapping, *International Society for Magnetic Resonance in Medicine (Paris, France)*
+
+1. Conlin, C, Dong, J, **Decker, ST**, et al. (2018), Reproducibility of Calf-Muscle Perfusion Measurements from Dynamic Contrast-Enhanced MRI, *International Society for Magnetic Resonance in Medicine (Paris, France)*
+
+1. **Decker, ST**, et al. (2018), Effects of Tetrahydrobiopterin on Limb Blood Flow and Muscle Metabolism in Patients with COPD, *American College of Sports Medicine Annual Meeting (Minneapolis, MN)*
+
+1. **Decker, ST**, Rowe, J (2017), Effects of Acute Exercise on Postprandial Lipemia and Postprandial Glycemia, *Texas American College of Sports Medicine Regional Conference (Waco, TX)*
+
+# Scholastic Honors
+
+```{r}
+tribble(
+  ~ Year, ~ Award, ~ Institution,
+  "2026", "Outstanding Postdoctoral Scholar", "Department of Nutrition & Integrative Physiology",
+  "2025", "Iozzo Award Finalist", "American Society for Matrix Biology",
+  "2025", "Trainee Award", "American Society of Nephrology",
+  "2025", "Haumana 'O Pasifika Program Near-Peer Mentor", "",
+  "2024", "BRIDGE-UP HBCU Training Program Near-Peer Mentor", "",
+  "2024", "Travel Award Recipient", "American Society of Matrix Biology",
+  "2023", "Research Development Award Recipient", "National Kidney Foundation of Utah and Idaho",
+  "2023", "T32 Metabolism Fellowship Awardee", "",
+  "2023", "Haumana 'O Pasifika Program Near-Peer Mentor", "",
+  "2020", "Travel Award Recipient", "University of Massachusetts Amherst",
+  "2019", "Graduate Student Presentation Award", "International Society of Magnetic Resonance in Medicine",
+  "2015", "Graduate Student Research Development Award", "Texas ACSM"
+) %>%
+  detailed_entries(Award, Year, Institution)
+```
 
 # Oral Presentations
 
+## International
+
 ```{r}
 tribble(
-  ~ Year, ~ Title, ~ Institution, ~ Where,
-  "Nov 2021", "Connecting the Dots of the Power Grid: Assessing mitochondrial membrane potential and ADP/ATP translocase activity in permeabilized skeletal muscle fiber bundles", "University of Massachusetts Amherst Department of Kinesiology", "",
-  "Nov 2019", "The Physiological Role of Sirtuins: A Target for Aging or More Hype?", "University of Massachusetts Amherst Department of Kinesiology", "",
-  "May 2019", "Effects of Tetrahydrobiopterin on Limb Blood Flow and Muscle Metabolism in Patients with COPD", "International Society for Magnetic Resonance in Medicine - Montreal, Quebec", ""
-) %>% 
-  detailed_entries(Title, Year, Where, Institution)
+  ~ Date, ~ Title, ~ Venue,
+  "11/2025", "Novel Humanized X-Linked Alport Syndrome Missense Variants Induce ER Stress and Early Glomerular Dysfunction", "American Society for Matrix Biology Biannual Meeting, Baltimore MD",
+  "11/2025", "Novel Humanized X-Linked Alport Syndrome Missense Variants Induce ER Stress and Early Glomerular Dysfunction", "American Society of Nephrology, Houston TX",
+  "05/2019", "Effects of Tetrahydrobiopterin on Limb Blood Flow and Muscle Metabolism in Patients with COPD", "International Society for Magnetic Resonance in Medicine, Montreal QC"
+) %>%
+  detailed_entries(Title, Date, Venue)
 ```
 
-# Funding
+## National/Regional
 
 ```{r}
 tribble(
-  ~ Year, ~ Award, ~ Institution, ~ Amount,
-  "Dec 2022", "T32 Fellowship", "University of Utah Diabetes and Metabolism Research Center", "Submitted",
-  "Mar 2020", "Research Travel Award Recipient", "UMass Amherst Department of Kinesiology", "Awarded $500",
-  "Jun 2019", "Predoctoral Fellowship", "American Heart Association", "Not Funded",
-  "May 2019", "Trainee Stipend Award Recipient", "International Society for Magnetic Resonance in Medicine","Awarded $200 & Conference Registration",
-  "Mar 2016", "Student Research Development Award Recipient", "Texas American College of Sports Medicine"," Awarded $500",
-) %>% 
-  detailed_entries(Award, Year, Amount, Institution)
+  ~ Date, ~ Title, ~ Venue,
+  "10/2025", "Novel Humanized X-Linked Alport Syndrome Missense Variants Induce ER Stress and Early Glomerular Dysfunction", "Center for Metabolic Health Annual Retreat, Salt Lake City UT",
+  "02/2017", "Effects of Acute Exercise on Postprandial Lipemia and Postprandial Glycemia", "Texas American College of Sports Medicine Regional Conference, Waco TX"
+) %>%
+  detailed_entries(Title, Date, Venue)
 ```
 
-# Honors & Awards
+## Local
 
 ```{r}
 tribble(
-  ~ Year, ~ Award, ~ Institution, ~ Amount,
-  "Feb 2017", "Student Research Poster Finalist - Masters Category", "Texas American College of Sports Medicine","",
-  "Feb 2014", "SFASU Undergraduate Research Conference Top Scholar", "Stephen F. Austin State University School of Honors","",
-) %>% 
-  detailed_entries(Award, Year, Amount, Institution)
-```
-
-
-# Professional Development and Training
-
-```{r}
-tribble(
-  ~Year, ~Institution, ~Title, ~Location, ~Desc,
-  "Current", "American College of Sports Medicine", "Indianapolis, Indiana", "Member", "Certified Clinical Exercise Physiologist",
-  "Current", "American College of Sports Medicine", "Indianapolis, Indiana", "Member", "Certified Exercise Physiologist",
-  "Current", "American College of Sports Medicine", "Indianapolis, Indiana", "Member", "Exercise is Medicine Credential Level 3",
-  "Current", "American Physiological Society", "Rockville, Maryland", "Member", NA,
-  "Current", "International Society for Magnetic Resonance in Medicine", "Concord, California", "Member", NA,
-  "Jun 2019", "Oroboros O2k-Workshop on High-Resolution Respirometry (HRR)", "Schröcken, Austria", "Oroboros Instruments", NA
-) %>% 
-  detailed_entries(Institution, Year, Title, Location, Desc)
-```
-
-# Mentoring
-
-## Graduate
-
-```{r}
-tribble(
-  ~Year, ~Name, ~Title, ~Project, ~Desc,
-  "2020-2023", "M Enes Erol", NA, "Currently pursuing a PhD at the University of Massachusetts Amherst", "Trained on mitochondrial respiration, Doppler ultrasound, phlebotomy, spectrophotometry, MR spectroscopy, and other lab techniques",
-  "2020-2023", "M Enes Erol", NA, "Currently pursuing a PhD at the University of Massachusetts Amherst", "Mentored in statistical and data analysis, principles of human pysiology, and scientific writing",
-  "2019-2022", "Alexs Matias", NA, "Currently pursuing a PhD at the University of Delaware", "Trained on mitochondrial respiration, Doppler ultrasound, phlebotomy, and MR spectroscopy",
-  "2019-2022", "Alexs Matias", NA, "Currently pursuing a PhD at the University of Delaware", "Mentored in statistical and data analysis and principles of human pysiology"
-) %>% 
-  detailed_entries(Name, Year, Title, Project, Desc)
-```
-
-
-## Undergraduate 
-
-\* Denotes students who worked on undergraduate honors thesis projects
-
-```{r}
-tribble(
-  ~Year, ~Name, ~Title, ~Project, ~Desc,
-  "2022-Present", "Tiana Huang", NA, "Undergraduate Honors Thesis: TBD", "Trained how to collect skeletal muscle mitochondrial respiration data using the Oxygraph O2K",
-  "2021-Present", "*Sean Bannon", NA, "Undergraduate Honors Thesis: MitoTEMPO Restores Mitochondrial Function Following Acute Cigarette Smoke Exposure", "Currently serving on honors thesis committee",
-  "2021-Present", "*Sean Bannon", NA, "Undergraduate Honors Thesis: MitoTEMPO Restores Mitochondrial Function Following Acute Cigarette Smoke Exposure", "Trained how to collect skeletal muscle mitochondrial respiration data using the Oxygraph O2K",
-  "2021-Present", "William Callahan", NA, NA, "Trained how to collect skeletal muscle mitochondrial respiration data using the Oxygraph O2K",
-  "2020-2022", "*Mia Calderone", NA, "Undergraduate Honors Thesis: Effects of Heat Therapy on Cardiovascular and Muscular Health in Long-Haul COVID-19 Patients", "Trained how to collect skeletal muscle mitochondrial respiration data using the Oxygraph O2K",
-  "2019-2022", "John Madden", NA, NA, "Trained how to collect skeletal muscle mitochondrial respiration data using the Oxygraph O2K",
-  "2018-2020", "*Jyotika Vallurupalli", "", "Undergraduate Honors Thesis: Investigating the Roles of COVID-19 on Vascular Funciton", "Trained the assessment of vascular function using Doppler Ultrasound and continuous non-invasive arterial pressure",
-  "2018-2020", "*Sebastien Rauch", "", "Undergraduate Honors Thesis: Validity and Specificity of Tetramethylrhodamine, Methyl Ester (TMRM) Dye in Mice Gastrocnemius Muscle Fiber Bundles for Assessing Mitochondrial Membrane Potential", "Trained how to collect skeletal muscle mitochondrial respiration data using the Oxygraph O2K & assessment of vascular function using Doppler Ultrasound",
-  "2018-2020", "Todd Maniscalchi", "", "", "Trained how to collect skeletal muscle mitochondrial respiration data using the Oxygraph O2K & assessment of vascular function using Doppler Ultrasound",
-  "2018-2020", "Joseph Howard", "", "", "Trained how to collect skeletal muscle mitochondrial respiration data using the Oxygraph O2K"
-) %>% 
-  detailed_entries(Name, Year, Title, Project, Desc)
-
+  ~ Date, ~ Title, ~ Venue,
+  "03/2024", "A Novel Approach for Assessing Mitochondrial Respiration in Freshly Isolated Glomerular and Tubular Fractions from Whole Mouse Kidney", "Nephrology Conference, Division of Nephrology and Hypertension, University of Utah School of Medicine",
+  "01/2024", "Developing a Novel Mouse Model of X-Linked Alport Syndrome (XLAS)", "Research in Progress, University of Utah Department of Nutrition and Integrative Physiology",
+  "11/2021", "Connecting the Dots of the Power Grid: Mitochondrial Membrane Potential in Permeabilized Skeletal Muscle", "University of Massachusetts Amherst Department of Kinesiology",
+  "03/2020", "The Physiological Role of Sirtuins: Aging Targets or Hype?", "University of Massachusetts Amherst"
+) %>%
+  detailed_entries(Title, Date, Venue)
 ```
 
 # Teaching Experience
-
-\* Denotes Graduate-level Class
 
 ## Instructor of Record
 
 ```{r}
 tribble(
   ~ Semester, ~ Where, ~ Course, ~ Blank,
+  "Spring 2025 - Present", "University of Utah", "BIOL 2420 - Human Physiology", "",
   "Summer 2021", "University of Massachusetts Amherst", "KIN 272 - Anatomy & Physiology II", "",
-  "Fall 2015 & Spring 2016", "Stephen F. Austin State University", "KIN 100 - Physical Fitness Concepts and Activities", "", 
-  "Spring 2015", "Stephen F. Austin State University", "KIN 120 - Foundations of Kinesiology", "", 
-  "Fall 2014", "Stephen F. Austin State University", "KIN 200 - Fitness Activites for Life", "", 
-) %>% 
+  "Fall 2015 & Spring 2016", "Stephen F. Austin State University", "KIN 100 - Physical Fitness Concepts", ""
+) %>%
   detailed_entries(Course, Semester, Blank, Where)
 ```
 
@@ -224,11 +315,66 @@ tribble(
 ```{r}
 tribble(
   ~ Semester, ~ Where, ~ Course, ~ Blank,
-  "Spring 2021 & 2022", "University of Massachusetts Amherst", "KIN 470 - Exercise Physiology", "", 
+  "Spring 2021 & 2022", "University of Massachusetts Amherst", "KIN 470 - Exercise Physiology", "",
   "Fall 2020", "University of Massachusetts Amherst", "KIN 270 - Anatomy & Physiology I", "",
-  "Fall 2019", "University of Massachusetts Amherst", "*KIN 570 - Advanced Exercise Physiology", "", 
-  "Fall 2018 & Spring 2019", "University of Massachusetts Amherst", "KIN 110 - Human Performance and Nutrition", "",
-  "Fall 2015 & Spring 2016", "Stephen F. Austin State University", "KIN 417 - Analysis of Movement Lab", ""
-) %>% 
+  "Fall 2019", "University of Massachusetts Amherst", "KIN 540 - Advanced Exercise Physiology", ""
+) %>%
   detailed_entries(Course, Semester, Blank, Where)
+```
+
+# Mentoring and Advising
+
+## Graduate Students
+
+```{r}
+tribble(
+  ~ Year, ~ Name, ~ Desc,
+  "2023 - Present", "Precious Opurum", "Ph.D. Candidate, University of Utah",
+  "2020 - 2023", "M. Enes Erol", "Ph.D. Candidate, University of Nebraska Omaha",
+  "2019 - 2022", "Alexs Matias", "Ph.D. Candidate, University of Delaware"
+) %>%
+  detailed_entries(Name, Year, Desc)
+```
+
+## Undergraduate Students
+
+```{r}
+tribble(
+  ~ Year, ~ Name, ~ Desc,
+  "2025 - Present", "Za'rya Smith", "Pacific Islander Research Internship Program Fellow",
+  "2025 - Present", "Za'rya Smith", "Achievement: Recipient of Undergraduate Research Opportunity Program Funding (Fall 2025)",
+  "2025 - Present", "Za'rya Smith", "Achievement: Haumana O' Pasifika Scholar (Summer 2025)",
+  "2024", "Kennedy Moses", "BRIDGE UP HBCU Internship Program; Undergraduate student at Prairie View A&M University (Texas)",
+  "2024", "Kennedy Moses", "Achievement: Winner of BRIDGE UP HBCU Poster Session (Summer 2024)",
+  "2023 - 2024", "Venisia Paula", "Pacific Islander Research Internship Program Fellow",
+  "2023 - 2024", "Venisia Paula", "Achievement: Recipient of Undergraduate Research Opportunity Program Funding (Spring 2024)",
+  "2023 - 2024", "Venisia Paula", "Achievement: Haumana O' Pasifika Scholar (Summer 2023)",
+  "2021 - 2023", "Sean Bannon", "Applying for medical school",
+  "2021 - 2023", "Sean Bannon", "Achievement: Rising Researcher Award",
+  "2021 - 2023", "Sean Bannon", "Achievement: Named University of Massachusetts Amherst School of Public Health and Health Sciences 21st Century Leader",
+  "2018 - 2020", "William Callahan", NA,
+  "2018 - 2020", "Mia Calderone", "Medical Student at Auburn University, Auburn AL",
+  "2018 - 2020", "John Madden", "Medical Student at Xavier University, Philadelphia PA",
+  "2018 - 2020", "Jyotika Vallurupalli", "Medical student at University of New England, Biddeford ME",
+  "2018 - 2020", "Sebastien Rauch", "Scientist at Biogen",
+  "2018 - 2020", "Todd Maniscalchi", "Physician Assistant",
+  "2018 - 2020", "Joe Howard", "Nurse"
+) %>%
+  detailed_entries(Name, Year, Desc)
+```
+
+# Professional Service and Memberships
+
+```{r}
+tribble(
+  ~ Date, ~ Organization, ~ Role,
+  "2023 - Present", "American Society of Matrix Biology", "Member",
+  "2023 - Present", "American Society of Matrix Biology", "Outreach & Communications Committee",
+  "2023 - Present", "American Society of Matrix Biology", "2027 Conference Planning Committee",
+  "2023 - Present", "American Society of Nephrology", "Member",
+  "2018 - Present", "International Society for Magnetic Resonance in Medicine", "Member",
+  "2017 - Present", "American Physiological Society", "Member",
+  "2014 - Present", "American College of Sports Medicine", "Member"
+) %>%
+  detailed_entries(Organization, Date, Role)
 ```
